@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little More Happiness</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fff1eb, #e8dff5, #fce4ec);
+    color: #654b60;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    letter-spacing: 3px;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin: 25px;
+}
+
+p {
+    max-width: 650px;
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 12px;
+}
+
+.heart {
+    font-size: 55px;
+    animation: heartbeat 1.5s infinite;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #b47b9e;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #936080;
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+    font-size: 21px;
+}
+
+section {
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255,255,255,0.4);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+</style>
+</head>
+
+<body>
+
+<header>A LITTLE CORNER OF HAPPINESS ✨</header>
+
+<div class="hero">
+    <div class="heart">❤️</div>
+
+    <h1>You Are Your Own Beautiful Journey</h1>
+
+    <p>
+        Life doesn't have to be perfect to be beautiful.
+        There is magic in little moments, strength in every
+        struggle, and hope in every new beginning.
+    </p>
+
+    <button onclick="showMessage()">
+        A little reminder for you 🌷
+    </button>
+
+    <div id="message">
+        You are doing better than you think.
+        Keep believing in yourself. Your story is still unfolding. ❤️
+    </div>
+</div>
+
+<section>
+    <h2>Things Worth Remembering</h2>
+    <p>🌸 Be proud of how far you have come.</p>
+    <p>☀️ Give yourself permission to rest.</p>
+    <p>🦋 Never stop dreaming.</p>
+    <p>💗 Choose happiness in little things.</p>
+</section>
+
+<footer>
+    Made with love ❤️ | Every day is a new beginning.
+</footer>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
